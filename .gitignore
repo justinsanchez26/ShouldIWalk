@@ -1,0 +1,25 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+Properties/launchSettings.json
+appsettings.Local.json
+
+# Secrets - NEVER commit
+.env
+.env.local
+.env.*.local
+secrets.json
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Build output
+build/
+dist/
+
+# IDE
+.idea/
+*.swp
